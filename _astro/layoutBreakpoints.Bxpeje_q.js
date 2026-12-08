@@ -1,0 +1,1 @@
+var e={mobileLayoutMaxWidthPx:820};export{e as t};
